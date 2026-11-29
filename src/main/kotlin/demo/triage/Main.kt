@@ -9,5 +9,6 @@ fun main(args: Array<String>) {
     }
 
     val config = AdkServerConfig.inMemory(HelloTimeAgent.rootAgent)
+        .copy(captureMessageContent = true)
     AdkDevServer(config).start(wait = true)
 }
