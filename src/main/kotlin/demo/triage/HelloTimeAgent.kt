@@ -19,7 +19,7 @@ object HelloTimeAgent {
     val rootAgent = LlmAgent(
         name = "hello_time_agent",
         model = Gemini(
-            name = "gemini-3.8-flash",
+            name = "gemini-3.5-flash-lite",
             apiKey = System.getenv("GOOGLE_API_KEY")
                 ?: error("Set GOOGLE_API_KEY before starting the agent."),
         ),
